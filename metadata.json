@@ -1,0 +1,7 @@
+{
+  "name": "ClimbWise - 抱石动作分析",
+  "description": "基于AI的攀爬动作对比分析工具，通过视频关键帧提取，从手、臂、核心、腿、脚五个维度深度对比攀爬技术。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
